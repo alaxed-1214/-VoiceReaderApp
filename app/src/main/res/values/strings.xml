@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">语音阅读助手</string>
+    <string name="start_listen">开始听</string>
+    <string name="stop_listen">停止</string>
+    <string name="reading_screen">正在读取屏幕内容…</string>
+    <string name="no_text_found">没有找到可读的文字</string>
+    <string name="grant_overlay_permission">请允许「显示在其他应用上层」权限</string>
+    <string name="grant_accessibility">请开启无障碍服务权限</string>
+    <string name="setup_guide_title">📢 使用说明</string>
+    <string name="setup_guide_step1">1️⃣ 点击下方「开启悬浮球」按钮</string>
+    <string name="setup_guide_step2">2️⃣ 在弹出的设置中，允许「显示悬浮窗」</string>
+    <string name="setup_guide_step3">3️⃣ 到手机「设置 > 无障碍 > 已安装的服务」中开启本App</string>
+    <string name="setup_guide_step4">4️⃣ 点击「打开悬浮球」，屏幕上会出现一个大按钮</string>
+    <string name="setup_guide_step5">5️⃣ 在任何App中，点击悬浮球就会自动朗读屏幕文字</string>
+    <string name="btn_open_floating">🎯 打开悬浮球</string>
+    <string name="btn_close_floating">🗑️ 关闭悬浮球</string>
+    <string name="btn_open_accessibility">🔓 去开启无障碍</string>
+    <string name="btn_check_permissions">✅ 我已设置好</string>
+    <string name="auto_read_mode">自动朗读模式</string>
+    <string name="auto_read_desc">开启后，切换屏幕时自动朗读</string>
+    <string name="read_speed">朗读速度</string>
+    <string name="permission_ok">权限已设置 ✓</string>
+    <string name="floating_active">悬浮球已开启 ✓</string>
+    <string name="floating_inactive">悬浮球未开启 ✗</string>
+    <string name="accessibility_active">无障碍已开启 ✓</string>
+    <string name="accessibility_inactive">无障碍未开启 ✗</string>
+    <string name="service_running">语音助手正在运行</string>
+    <string name="service_notification_channel">语音阅读服务</string>
+    <string name="click_to_read">点击朗读屏幕</string>
+    <string name="long_press_settings">长按打开设置</string>
+    <string name="reading_finished">朗读完成</string>
+</resources>

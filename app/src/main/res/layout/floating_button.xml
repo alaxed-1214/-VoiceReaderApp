@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/floatingIcon"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/floating_button_bg"
+        android:contentDescription="朗读按钮"
+        android:padding="16dp"
+        android:src="@drawable/ic_volume_up"
+        android:tint="#FFFFFF" />
+</FrameLayout>
